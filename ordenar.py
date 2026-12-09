@@ -28,3 +28,7 @@ palabras1= ["zaira","jose","abel","tomas"]
 print(palabras1)
 palabras1.sort(reverse=True)
 print(palabras1)
+
+
+#Lizette Vázquez Cortes 
+    

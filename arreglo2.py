@@ -54,3 +54,7 @@ nuevo = input("Ingresa el nuevo valor: ")
 frutas[posicion]= nuevo
 print("Arreglo modificado: ", frutas)
 
+
+#Lizette Vázquez Cortes 
+    
+

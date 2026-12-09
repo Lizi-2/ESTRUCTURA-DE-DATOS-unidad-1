@@ -49,3 +49,6 @@ print("Las peliculas son: ",peliculas)
 for pelicula in peliculas:
     print(pelicula)
 
+#Lizette Vázquez Cortes 
+    
+

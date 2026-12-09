@@ -25,3 +25,6 @@ while len(lista1) < 7: #longitud
 print("Tu lista es: ",lista1)
 print(lista1[3])
 
+#Lizette Vázquez Cortes 
+    
+

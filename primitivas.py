@@ -23,3 +23,6 @@ datos.insert(5,input("ingresa tu promedio: "))
 print(datos)
 
 
+#Lizette Vázquez Cortes 
+    
+
